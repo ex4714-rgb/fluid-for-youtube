@@ -37,7 +37,7 @@ To check the selected video format, right-click the YouTube player, open **Stats
 
 ## Tested hardware
 
-The creator tried the extension on a 2nd-generation Intel Core i3 PC with **12 GB DDR3 memory** and a **SATA SSD**. YouTube feels much smoother on that PC. This is an individual real-world experience, not a controlled benchmark or a performance guarantee. Results vary with the PC, graphics hardware, Firefox version, network, and YouTube changes.
+Tested on win10 with a 20 MB network, a 2nd-generation Intel Core i3 PC with **12 GB DDR3 memory** and a **SATA SSD**. YouTube feels much smoother on that PC. This is an individual real-world experience, not a controlled benchmark or a performance guarantee. Results vary with the PC, graphics hardware, Firefox version, network, and YouTube changes.
 
 ## Privacy
 
